@@ -61,6 +61,10 @@ These calculators are free. The full system that uses them daily — QR bundle t
 - [Free 30-day trial](https://scanerp.pro/#contact)
 - WhatsApp: +977-9863618347
 
+## References
+
+- [Garment production tracking systems compared (2026 guide)](https://scanerp.pro/blog/garment-production-tracking-system-2026-guide.html): how bundle QR codes are used in real-time tracking, with five systems compared. Published by Scan ERP, the maintainer of these packages.
+
 ## License
 
 MIT — see individual `LICENSE` files in each package directory.
